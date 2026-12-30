@@ -1,1 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#050505"/><g transform="translate(9.6 9.6) scale(.7)"><path d="M15 16h34v8H37v25h-9V24H15z" fill="#f6f5f2"/><path d="M42 16h8v33h-8z" fill="#a3a3a8"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="13" fill="#050505"/><text x="32" y="41" text-anchor="middle" fill="#f6f5f2" font-family="Arial,Helvetica,sans-serif" font-size="27" font-weight="700" letter-spacing="-2">JS</text></svg>
